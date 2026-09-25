@@ -1,0 +1,21 @@
+column,description,role
+brand,Vehicle manufacturer,categorical
+model,Specific two-wheeler model,categorical
+vehicle_type,Bike or Scooter,categorical
+year,Manufacturing year,numeric
+km_driven,Odometer reading in km,numeric
+engine_cc,Engine capacity,numeric
+fuel_type,Fuel type,categorical
+owner_count,Previous owner category,categorical
+location,City where vehicle is listed,categorical
+condition,Overall condition,categorical
+body_condition,Exterior/body condition,categorical
+engine_condition,Engine condition,categorical
+tyre_condition,Tyre condition,categorical
+damage_level,Visible damage severity,categorical
+service_history,Known service history,categorical
+insurance_status,Insurance status,categorical
+listing_text,Informal seller description,text
+asking_price,Seller/listing asking price (INR),numeric
+market_price,Synthetic fair market price target (INR),target
+estimated_repair_cost,Rule-based supporting repair estimate (INR),supporting
